@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/7c064f0714b9435d97bdb12655f0481c/artifacts
+end_time: 1763817256834
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7c064f0714b9435d97bdb12655f0481c
+run_name: polite-bat-51
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817235221
+status: 3
+tags: []
+user_id: anujb

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/4705a7fae84f4b5f8449140bbbf751e2/artifacts
+end_time: 1763817321303
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4705a7fae84f4b5f8449140bbbf751e2
+run_name: enchanting-bug-55
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817260423
+status: 3
+tags: []
+user_id: anujb

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/ecf69fc854174c75a2558bdee42ca724/artifacts
+end_time: 1763817250450
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ecf69fc854174c75a2558bdee42ca724
+run_name: bittersweet-crow-927
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817245986
+status: 3
+tags: []
+user_id: anujb

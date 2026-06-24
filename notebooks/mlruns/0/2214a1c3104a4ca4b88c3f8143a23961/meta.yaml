@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/2214a1c3104a4ca4b88c3f8143a23961/artifacts
+end_time: 1763817321244
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2214a1c3104a4ca4b88c3f8143a23961
+run_name: inquisitive-bee-783
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817315105
+status: 3
+tags: []
+user_id: anujb

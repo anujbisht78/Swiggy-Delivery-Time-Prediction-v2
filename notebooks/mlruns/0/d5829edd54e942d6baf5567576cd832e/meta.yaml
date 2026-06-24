@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/d5829edd54e942d6baf5567576cd832e/artifacts
+end_time: 1763817330323
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d5829edd54e942d6baf5567576cd832e
+run_name: whimsical-shoat-100
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817327435
+status: 3
+tags: []
+user_id: anujb

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/83d30c18605f474a9dea5c18a94fbffa/artifacts
+end_time: 1763817324007
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 83d30c18605f474a9dea5c18a94fbffa
+run_name: learned-bird-371
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817320758
+status: 3
+tags: []
+user_id: anujb

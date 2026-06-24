@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/518d0ac4a0974f1897aaf8439e31e7a7/artifacts
+end_time: 1763817276625
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 518d0ac4a0974f1897aaf8439e31e7a7
+run_name: upset-horse-520
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817254043
+status: 3
+tags: []
+user_id: anujb

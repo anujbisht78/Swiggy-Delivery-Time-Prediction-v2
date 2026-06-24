@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/2cbe10e92fcb415185a2dfb797fd8350/artifacts
+end_time: 1763817261003
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2cbe10e92fcb415185a2dfb797fd8350
+run_name: defiant-quail-946
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817235489
+status: 3
+tags: []
+user_id: anujb

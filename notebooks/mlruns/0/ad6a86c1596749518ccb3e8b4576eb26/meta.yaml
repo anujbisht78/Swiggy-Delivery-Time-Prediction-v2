@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/ad6a86c1596749518ccb3e8b4576eb26/artifacts
+end_time: 1763817329561
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ad6a86c1596749518ccb3e8b4576eb26
+run_name: languid-goat-966
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817326566
+status: 3
+tags: []
+user_id: anujb

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/baba490df502405eb967303002afeb62/artifacts
+end_time: 1763817267998
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: baba490df502405eb967303002afeb62
+run_name: orderly-hound-592
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817235479
+status: 3
+tags: []
+user_id: anujb

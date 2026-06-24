@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/ddd0d0558d5643089dcfa5de0a7d5422/artifacts
+end_time: 1763817305453
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ddd0d0558d5643089dcfa5de0a7d5422
+run_name: gregarious-stork-520
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817271458
+status: 3
+tags: []
+user_id: anujb

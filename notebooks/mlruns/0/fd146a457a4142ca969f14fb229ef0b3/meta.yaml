@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/fd146a457a4142ca969f14fb229ef0b3/artifacts
+end_time: 1763817260353
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fd146a457a4142ca969f14fb229ef0b3
+run_name: skillful-stag-300
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817235188
+status: 3
+tags: []
+user_id: anujb

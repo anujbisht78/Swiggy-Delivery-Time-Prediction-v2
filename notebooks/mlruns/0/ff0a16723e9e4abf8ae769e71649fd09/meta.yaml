@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/ff0a16723e9e4abf8ae769e71649fd09/artifacts
+end_time: 1763817315914
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ff0a16723e9e4abf8ae769e71649fd09
+run_name: smiling-midge-711
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817276669
+status: 3
+tags: []
+user_id: anujb

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/e3207a07afd648339c5d6ea6e1643283/artifacts
+end_time: 1763817271385
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e3207a07afd648339c5d6ea6e1643283
+run_name: sedate-fly-883
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817256873
+status: 3
+tags: []
+user_id: anujb

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/72ca3fe9d2fa496bb37457cd50f4c503/artifacts
+end_time: 1763817245912
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 72ca3fe9d2fa496bb37457cd50f4c503
+run_name: vaunted-tern-971
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817235386
+status: 3
+tags: []
+user_id: anujb

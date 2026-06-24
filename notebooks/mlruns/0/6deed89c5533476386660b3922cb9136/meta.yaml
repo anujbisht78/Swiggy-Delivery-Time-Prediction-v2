@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/6deed89c5533476386660b3922cb9136/artifacts
+end_time: 1763817327815
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6deed89c5533476386660b3922cb9136
+run_name: nebulous-gnu-788
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817323955
+status: 3
+tags: []
+user_id: anujb

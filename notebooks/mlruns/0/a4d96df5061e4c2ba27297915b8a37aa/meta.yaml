@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/a4d96df5061e4c2ba27297915b8a37aa/artifacts
+end_time: 1763817327411
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a4d96df5061e4c2ba27297915b8a37aa
+run_name: upset-loon-948
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817323346
+status: 3
+tags: []
+user_id: anujb

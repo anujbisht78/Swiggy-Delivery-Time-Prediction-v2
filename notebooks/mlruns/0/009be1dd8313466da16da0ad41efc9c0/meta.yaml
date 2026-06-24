@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/anujb/Machine-Learning/Projects/Swiggy-Delivery-Time-Prediction/notebooks/mlruns/0/009be1dd8313466da16da0ad41efc9c0/artifacts
+end_time: 1763817300471
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 009be1dd8313466da16da0ad41efc9c0
+run_name: glamorous-lark-692
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763817250517
+status: 3
+tags: []
+user_id: anujb
